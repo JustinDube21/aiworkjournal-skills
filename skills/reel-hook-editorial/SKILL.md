@@ -25,3 +25,11 @@ Inspect opening frames at 0, 0.5, 1 and 2 seconds, including on a phone-sized pr
 Record the hook sentence, opening visual, first evidence timestamp, fulfilled payoff timestamp, one observed weakness, and one change to try. If testing alternatives, hold the rest of the edit fixed; compare available early retention, mean watch time, shares and saves at comparable post ages. Small samples and subjective review are not proof of improved retention. If analytics or playback are unavailable, mark them unknown.
 
 Use existing recording, editing and rendering workflows. Do not fetch protected music or other creators' assets, disclose private data, create fake engagement, or publish without appropriate authorization.
+
+## Sustain attention after the hook
+
+A useful short is a miniature story, not a list of disconnected tips. Introduce a specific consequence, then a natural question a viewer could answer by looking. Show an observable unexpected result or contrast, explain why, and close that question with the fix. A second question is optional only when it earns a real answer within the short or clearly identifies a genuine follow-up; never withhold the promised result to force a replay. Start with stakes and visual evidence rather than attention-grabbing claims about brain chemistry or guaranteed retention.
+
+Example: “Both buttons look identical. One submits the form.” Show the local event counter move when the first is clicked, then the same visible action with the corrected event count. The surprise is real, the question is resolved, and the viewer gets one concrete check they can use. Never imply that actual delivery occurred in a blocked test.
+
+At the second-pass audit, note the timestamp of the question, unexpected evidence and resolution. If the middle only repeats the opening, cut it. If the ending fails to answer the opening, repair it or reject the draft. A series can end with a truthful next experiment after delivering today's result, not a fabricated cliffhanger or bait.
