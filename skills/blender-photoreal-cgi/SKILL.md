@@ -1,0 +1,20 @@
+---
+name: blender-photoreal-cgi
+description: Create and critique photorealistic Blender CGI product films, automotive shots, FOOH composites and cinematic 3D animations. Use for modeling, physical materials, lighting, cameras, motion, rendering and frame-by-frame realism verification; not for simple web UI motion graphics.
+---
+
+# Blender photoreal CGI
+
+Aim for imagery that holds up against real high-end cinematography, not game-engine polish. A realistic still is not proof of a realistic film. Prefer evidence over visual adjectives and resolution inflation. Never claim 100% indistinguishability, exact manufacturer fidelity, or native 4K/8K without the corresponding evidence.
+
+## Workflow
+1. Choose an exact subject/configuration and licensed references. Define the intended shot story, constraints, native target and limits. Inspect prior lessons in the shared reference library if available. Separate **identity fidelity** from **photographic credibility**. If the requested model is an interpretation, say so.
+2. Build accurate forms at physical scale, from multi-view and dimensions. Before shading, inspect orthographic/profile/front/rear and matched-perspective gray renders; check silhouette, part breaks, normals, contact and geometry. For products/vehicles, read [geometry](references/geometry.md).
+3. Establish a real-camera/light/material model before style effects. Read [materials and lighting](references/materials-lighting.md) and [cinematography](references/cinematography.md). Use matched-camera before/after stills and moving reflection proof. Prefer subtle physically motivated variation to indiscriminate grunge, glow or sharpening.
+4. For FOOH or live-plate work read [compositing](references/compositing.md). Preserve rights, plate metadata, lens, camera solve, lighting and scale; do not publish deceptive claims that an independent CGI shot actually occurred.
+5. Benchmark EEVEE and Cycles Metal on the same representative shot before committing. Choose based on actual flaws and budget, not engine prestige. Follow [render and temporal QC](references/render-qc.md) and [memory and disk optimization](references/memory-budget.md). Run the read-only resource-budget helper before heavy renders; one render lock; use local Mac, no unapproved cloud GPU, installation or costs. Default Reel 8–20 s, vertical, 60 **native** fps when applicable; 1080p/4K/8K according to approved brief and verified real render, no fake upscale.
+6. Before full render, compare a baseline with corrected geometry/material/light, hero images and a short true motion segment. Correct the largest visible realism defect. Preserve source so work is resumable. Render, inspect each shot at actual playback plus frame triplets around cuts and suspect motion. Review at normal phone scale and 100% crops; reject bad geometry, reflections, texture scale, shading, aliasing/temporal noise, unstable tracking, exposure/clipping, robotic camera or weak edits.
+7. Record the evidence in the [delivery contract](references/delivery.md). Use the local `scripts/check_contract.py` to check completeness and native claims; it **cannot** determine photorealism. Perform a candid visual review, revise, and document residual limitations. An actual approved video and audio track, not stills or a proof excerpt, are required for a final delivery. Only publish through the existing coordinator; never delete unique project assets without appropriate permission.
+
+## Reusable knowledge
+Use your own licensed reference library and prior audit records. Read only the relevant reference, not every file at once. Record the tested lesson, actual measurement, visual observation, remaining flaw and next experiment. For a real product, use an accurate authorized model or label the independent interpretation. For each high-end ad, use multiple independent critical review roles as appropriate (product fidelity, cinematography, VFX/materials, story/marketing, temporal/audio delivery), not scores as a substitute for evidence.
