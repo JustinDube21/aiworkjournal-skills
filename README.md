@@ -7,6 +7,8 @@ Original reusable agent skills for local creative production and operational wor
 - [Reel Hook Editorial](skills/reel-hook-editorial/SKILL.md): opening stakes, immediate visual evidence, short-video hook and retention review.
 - [Cinematic Edit & Sound](skills/cinematic-edit-sound/SKILL.md): purposeful compositions and camera moves, rough-cut workflow, sound layers and cue review.
 
+- [Business Systems Blueprint](skills/business-systems-blueprint/SKILL.md): integrated operating architecture for launch, consulting, and business transformation.
+
 Copy a skill directory into your Codex/Agent Skills directory. Each skill has an entrypoint and supporting references; scripts run with Python 3 and the standard library. No model, paid service, API key, or external assets are included. Technical validators check declarations and media planning, not artistic quality.
 
 Run CGI tests:
