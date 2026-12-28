@@ -4,6 +4,7 @@ Original reusable agent skills for local creative production and operational wor
 
 - [Blender Photoreal CGI](skills/blender-photoreal-cgi/SKILL.md): geometry, lighting, materials, cinematic camera, compositing, native render review and local resource budgeting.
 - [Operating Workflow](skills/operating-workflow/SKILL.md): task coordination, progressive loading, local diagnostics, and independent review.
+- [Reel Hook Editorial](skills/reel-hook-editorial/SKILL.md): opening stakes, immediate visual evidence, short-video hook and retention review.
 
 Copy a skill directory into your Codex/Agent Skills directory. Each skill has an entrypoint and supporting references; scripts run with Python 3 and the standard library. No model, paid service, API key, or external assets are included. Technical validators check declarations and media planning, not artistic quality.
 
