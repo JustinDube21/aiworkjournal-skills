@@ -30,6 +30,20 @@ Create a cue sheet with: timestamp/frame, visual event, desired perception, domi
 
 Before animating, make a deliberately composed static style frame for the opening and result: focal point, type system, spacing, contrast, visual hierarchy and a restrained palette. Model each motion as an explicit change from initial to final state, with an intentional easing curve and a reason to start at that frame. Use layer continuity, spacing and stagger sparingly; avoid templates that repeat the same movement on every element. Show actual isolated-app state or a clearly identified original explainer drawing, not a mock screenshot represented as proof. Capture only the intended surface and freeze or simplify unrelated motion. Audio cues belong to meaningful movements, clicks or reveals, not every word. Check start, intermediate and end frames at the real output size with captions and sound; remove an effect when it distracts from the result. Use existing local design and capture tools unless a new integration has a demonstrated need and explicit authorization.
 
+## Expressive product cuts
+
+Select one or two techniques that enhance the intended reveal; compare against an unprocessed cut. Never use an effect to hide weak product geometry.
+
+- **Slow shutter:** intentional exposure-time motion blur for a fast move; preserve readable and sharp hero frames. In CGI use physical shutter/motion blur, not indiscriminate frame blending.
+- **Negative/inverted accent:** brief controlled editorial contrast; use sparingly, avoid rapid high-contrast flashing, never invert the product's core beauty shot.
+- **Match cut:** align shape, position or movement across two different shots; check the adjacent frames for continuity.
+- **Detail shot:** choose a macro angle whose texture, contact or construction proves the product's identity, then return to its context.
+- **Lens distortion:** motivated optical warp or transition; calibrate physical lens geometry and protect the product silhouette.
+- **Object reveal / pop:** wipe behind an original foreground object or use controlled scale/visibility and easing; let the effect reveal a meaningful detail. Keep visual contact and scale plausible.
+- **Directional blur:** match the movement vector at a short transition, not every frame; keep the source image before and after readable.
+
+Use a short original test at native output rate, inspect the frames around cuts and watch at phone size before committing to the full edit. A/B against a clean cut. Reference: [Will Vail's effect breakdown](https://www.instagram.com/reel/Df97b3bxVUL/) (visual examples only; no source footage/audio reused).
+
 ## Review and learn
 
 - Check actual opening frames, action/proof and final frame at phone size, evaluate the full decoded edit and sound. Listen to the actual mix if audio perception is available; otherwise report only measurable checks and seek an audition instead of claiming listening.
