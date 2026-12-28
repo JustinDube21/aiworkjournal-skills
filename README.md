@@ -9,6 +9,8 @@ Original reusable agent skills for local creative production and operational wor
 
 - [Business Systems Blueprint](skills/business-systems-blueprint/SKILL.md): integrated operating architecture for launch, consulting, and business transformation.
 
+- [Social Content Research Loop](skills/social-content-research-loop/SKILL.md): research peer benchmarks, hook patterns, original creative briefs and post-performance learning.
+
 Copy a skill directory into your Codex/Agent Skills directory. Each skill has an entrypoint and supporting references; scripts run with Python 3 and the standard library. No model, paid service, API key, or external assets are included. Technical validators check declarations and media planning, not artistic quality.
 
 Run CGI tests:
